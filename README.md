@@ -124,4 +124,4 @@ MLP-XOR-Backpropagation/
 
 ## Author
 
-Computer Engineering Student
+Parnian Arif
